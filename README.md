@@ -2,8 +2,8 @@
 
 Página web de currículum vitae construida con [Astro](https://astro.build) (salida estática, sin framework de UI) y CSS moderno. Publicada en GitHub Pages desde la rama `main`, carpeta raíz.
 
-- URL pública: `https://gabrielc086-jpg.github.io/cv/`
-- Repositorio: `https://github.com/gabrielc086-jpg/cv`
+- URL pública: `https://gabrielc086-jpg.github.io/cv-web/`
+- Repositorio: `https://github.com/gabrielc086-jpg/cv-web`
 - Correo: `gabrielc086@gmail.com`
 - GitHub: [gabrielc086-jpg](https://github.com/gabrielc086-jpg)
 - PDF descargable: `Curriculum_Vitae_Dos_Hojas-v3.pdf` (2 páginas, sin los proyectos de GABO_SSH3 ni el laboratorio virtual/ACS).
@@ -20,7 +20,7 @@ npm run dev
 La web local queda en:
 
 ```text
-http://localhost:4321/cv/
+http://localhost:4321/cv-web/
 ```
 
 Otros comandos:
